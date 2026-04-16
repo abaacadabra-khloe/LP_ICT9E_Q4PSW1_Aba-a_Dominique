@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice Activity</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: sans-serif;
+        }
+
+        body {
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .login-card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 320px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        label {
+            margin-bottom: 8px;
+            font-size: 14px;
+            color: #444;
+            font-weight: bold;
+        }
+
+        input[type="text"], 
+        input[type="password"] {
+            padding: 12px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 16px;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: #4A90E2;
+        }
+
+        input[type="submit"] {
+            background-color: #4A90E2;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            margin-top: 5px;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #357ABD;
+        }
+    </style>
+</head>
+<body>
+
+<div class="login-card">
+    <form onsubmit="event.preventDefault(); authenticate();">
+        <label>Username</label>
+        <input type="text" id="uname" placeholder="Enter Username" required>
+        
+        <label>Password</label>
+        <input type="password" id="psw" placeholder="Enter Password" required>
+        
+        <input type="submit" value="Login">
+    </form>
+</div>
+
+<script>
+    function authenticate() {
+        var username = document.getElementById("uname").value;
+        var password = document.getElementById("psw").value;
+
+        if (username === 'Khloe Aba-a' && password === 'ilovekirbythebus') {
+            alert("Welcome " + username);
+        } else {
+            alert("Invalid credentials");
+        }
+    }
+</script>
+
+</body>
+</html>
